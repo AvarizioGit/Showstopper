@@ -8,6 +8,15 @@ SMODS.Atlas({
 })
 
 SMODS.Atlas({
+    key = "Blinds", 
+    path = "Blinds.png", 
+    px = 34,
+    py = 34, 
+    frames = 21,
+    atlas_table = "ANIMATION_ATLAS"
+})
+
+SMODS.Atlas({
     key = "modicon", 
     path = "ModIcon.png", 
     px = 34,
@@ -28,6 +37,14 @@ SMODS.Atlas({
 SMODS.Atlas({
     key = "Jokers", 
     path = "Jokers.png", 
+    px = 71,
+    py = 95, 
+    atlas_table = "ASSET_ATLAS"
+})
+
+SMODS.Atlas({
+    key = "CustomConsumables", 
+    path = "CustomConsumables.png", 
     px = 71,
     py = 95, 
     atlas_table = "ASSET_ATLAS"
@@ -67,7 +84,6 @@ if true then
     assert(SMODS.load_file("jokers/1bookmove.lua"))()
     assert(SMODS.load_file("jokers/1disintegratedjoker.lua"))()
     assert(SMODS.load_file("jokers/1patternrecognition.lua"))()
-    assert(SMODS.load_file("jokers/1poweredup.lua"))()
     assert(SMODS.load_file("jokers/1smotheredmate.lua"))()
     assert(SMODS.load_file("jokers/1supplycache.lua"))()
     assert(SMODS.load_file("jokers/2allrounder.lua"))()
@@ -109,7 +125,24 @@ if true then
     assert(SMODS.load_file("jokers/3pfd.lua"))()
     assert(SMODS.load_file("jokers/1deathsheet.lua"))()
     assert(SMODS.load_file("jokers/2hardhat.lua"))()
+    assert(SMODS.load_file("jokers/2bungalow.lua"))()
+    assert(SMODS.load_file("jokers/3mountainking.lua"))()
+    assert(SMODS.load_file("jokers/2heritage.lua"))()
+    assert(SMODS.load_file("jokers/3omnicard.lua"))()
+    assert(SMODS.load_file("jokers/2luckiercards.lua"))()
+    assert(SMODS.load_file("jokers/3mirror.lua"))()
+    assert(SMODS.load_file("jokers/3withincount.lua"))()
+    assert(SMODS.load_file("jokers/2forklift.lua"))()
+    assert(SMODS.load_file("jokers/3cardpack.lua"))()
 end
+-- load the consumables
+--[[
+if true then
+    assert(SMODS.load_file("consumables/adamas.lua"))()
+    assert(SMODS.load_file("consumables/clava.lua"))()
+    assert(SMODS.load_file("consumables/cor.lua"))()
+    assert(SMODS.load_file("consumables/pala.lua"))()
+end]]
 -- load the vouchers
 if true then
     assert(SMODS.load_file("vouchers/quality_goods.lua"))()
@@ -150,7 +183,6 @@ SMODS.ObjectType({
         ["j_swp_1bookmove"] = true,
         ["j_swp_1disintegratedjoker"] = true,
         ["j_swp_1patternrecognition"] = true,
-        ["j_swp_1poweredup"] = true,
         ["j_swp_1smotheredmate"] = true,
         ["j_swp_1supplycache"] = true,
         ["j_swp_2allrounder"] = true,
@@ -191,7 +223,16 @@ SMODS.ObjectType({
         ["j_swp_3throbber"] = true,
         ["j_swp_3pfd"] = true,
         ["j_swp_1deathsheet"] = true,
-        ["j_swp_2hardhat"] = true
+        ["j_swp_2hardhat"] = true,
+        ["j_swp_2bungalow"] = true,
+        ["j_swp_3mountainking"] = true,
+        ["j_swp_2heritage"] = true,
+        ["j_swp_3omnicard"] = true,
+        ["j_swp_2luckiercards"] = true,
+        ["j_swp_3mirror"] = true,
+        ["j_swp_3withincount"] = true,
+        ["j_swp_2forklift"] = true,
+        ["j_swp_3cardpack"] = true
     },
 })
 
@@ -199,14 +240,34 @@ SMODS.ObjectType({
 SMODS.current_mod.optional_features = function()
     return {
         cardareas = {},
-        post_trigger = true 
+        post_trigger = true ,
+        quantum_enhancements = true
     }
 end
 
 if true then
     assert(SMODS.load_file("tags/finale.lua"))()
     assert(SMODS.load_file("tags/encore.lua"))()
+    assert(SMODS.load_file("tags/shadow.lua"))()
+    assert(SMODS.load_file("tags/wealth.lua"))()    
 end
+
+if true then
+    assert(SMODS.load_file("blinds/the_breeze.lua"))()
+    assert(SMODS.load_file("blinds/the_crosshair.lua"))()
+    assert(SMODS.load_file("blinds/the_thief.lua"))()
+    assert(SMODS.load_file("blinds/the_scale.lua"))()
+    assert(SMODS.load_file("blinds/the_enigma.lua"))()
+    assert(SMODS.load_file("blinds/the_toxic.lua"))()
+    assert(SMODS.load_file("blinds/the_note.lua"))()
+    assert(SMODS.load_file("blinds/quartz_quatrefoil.lua"))()
+    assert(SMODS.load_file("blinds/carmine_cross.lua"))()
+    assert(SMODS.load_file("blinds/tangerine_triplet.lua"))()
+    assert(SMODS.load_file("blinds/nefarious_nuke.lua"))()
+    assert(SMODS.load_file("blinds/umbral_umbrella.lua"))()
+    assert(SMODS.load_file("blinds/brilliant_blunder.lua"))()
+end
+
 
 swp_uti = {}
 
@@ -255,3 +316,4 @@ SMODS.Atlas({
 SMODS.load_file("utils/misc.lua")()
 SMODS.load_file("utils/definitions.lua")()
 SMODS.load_file("utils/crossmod.lua")()
+-- SMODS.load_file("utils/pokerhands.lua")()
