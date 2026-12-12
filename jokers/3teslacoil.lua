@@ -27,7 +27,7 @@ SMODS.Joker{ --Tesla Coil
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     attributes = {'enhancements'},
     atlas = 'Jokers',
     pools = { ["swp_swp_jokers"] = true },

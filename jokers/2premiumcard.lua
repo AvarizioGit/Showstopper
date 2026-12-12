@@ -33,7 +33,7 @@ SMODS.Joker{ --Premium Card
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     pools = { ["swp_swp_jokers"] = true },
     

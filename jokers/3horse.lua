@@ -30,7 +30,7 @@ SMODS.Joker{ --Horse
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     pools = { ["nx_nx_jokers"] = true },
     

@@ -126,7 +126,12 @@ return {
                 text = {
                     "Played {C:attention}3s{} gives {C:blue}+#1#{}",
                     "Chips when scored",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Triplet{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_triad_buffed = {
                 name = "Triad",
@@ -140,7 +145,12 @@ return {
                 text = {
                     "First played {C:attention}face card{}",
                     "gains {C:gold}$#1#{} when scored",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Company Business Card{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_agency_buffed = {
                 name = "Agency",
@@ -155,7 +165,12 @@ return {
                     "{C:attention}Held{} cards with {C:clubs}Blue{}",
                     "attributes gains {C:blue}+#1#{}",
                     "Chips at {C:attention}end of round{}",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Bluescreen{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_crash_buffed = {
                 name = "Crash",
@@ -170,7 +185,12 @@ return {
                 text = {
                     "{C:green}#1# in #2#{} chance to",
                     "retrigger {C:attention}scored{} cards",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Survey{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_poll_buffed = {
                 name = "Poll",
@@ -184,7 +204,12 @@ return {
                 text = {
                     "{C:attention}+#1#{} Hand",
                     "{C:attention}+#1#{} hand size",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Plus One{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_extra_buffed = {
                 name = "Extra",
@@ -200,7 +225,12 @@ return {
                 text = {
                     "Creates a {C:attention}Coupon Tag{} when",
                     "{C:attention}Small Blind{} is defeated",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Membership Card{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_blackcard_buffed = {
                 name = "Black Card",
@@ -215,7 +245,12 @@ return {
                     "Gains {C:blue}+#2#{} Chip when",
                     "a card is {C:attention}triggered{}",
                     "{C:inactive}(Currently{} {C:blue}+#1#{} {C:inactive}Chips){}"
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}Social Security Card{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_identity_buffed = {
                 name = "Identity",
@@ -232,7 +267,12 @@ return {
                     "a random {C:dark_edition}Negative{} {C:attention}Joker{}",
                     "when a Joker is {C:attention}sold{}",
                     "{C:inactive}(Once per Ante){}",
-                }
+                },
+                unlock = {
+                    "Win a run with",
+                    "{C:attention}???{} on",
+                    "{C:attention}Gold Stake{} difficulty",
+                },
             },
             pnr_swp_nil_buffed = {
                 name = "Nil",

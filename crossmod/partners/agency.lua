@@ -1,7 +1,7 @@
 Partner_API.Partner {
     key = "agency",
-    unlocked = true,
-    discovered = true,
+    unlocked = false,
+    discovered = false,
     pos = { x = 1, y = 0 },
     atlas = "partners",
     config = { extra = { money = 1 } },
@@ -17,6 +17,17 @@ Partner_API.Partner {
             return {
                 vars = { card.ability.extra.money }
             }
+        end
+    end,
+
+    check_for_unlock = function(self, args)
+        for _, v in pairs(G.P_CENTER_POOLS["Joker"]) do
+            if v.key == "j_swp_2companycard" then
+                if get_joker_win_sticker(v, true) >= 8 then
+                    return true
+                end
+                break
+            end
         end
     end,
 

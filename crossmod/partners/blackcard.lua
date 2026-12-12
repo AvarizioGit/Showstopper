@@ -1,7 +1,7 @@
 Partner_API.Partner {
     key = "blackcard",
-    unlocked = true,
-    discovered = true,
+    unlocked = false,
+    discovered = false,
     pos = { x = 2, y = 1 },
     atlas = "partners",
     link_config = { j_swp_3membership = 1 },
@@ -11,6 +11,17 @@ Partner_API.Partner {
             return {
                 key = "pnr_swp_blackcard_buffed"
             }
+        end
+    end,
+
+    check_for_unlock = function(self, args)
+        for _, v in pairs(G.P_CENTER_POOLS["Joker"]) do
+            if v.key == "j_swp_3membership" then
+                if get_joker_win_sticker(v, true) >= 8 then
+                    return true
+                end
+                break
+            end
         end
     end,
 

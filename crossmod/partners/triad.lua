@@ -1,7 +1,7 @@
 Partner_API.Partner {
     key = "triad",
-    unlocked = true,
-    discovered = true,
+    unlocked = false,
+    discovered = false,
     pos = { x = 0, y = 0 },
     atlas = "partners",
     config = { extra = { chips = 33, xchips = 1.2 } },
@@ -19,6 +19,18 @@ Partner_API.Partner {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        for _, v in pairs(G.P_CENTER_POOLS["Joker"]) do
+            if v.key == "j_swp_2triplet" then
+                if get_joker_win_sticker(v, true) >= 8 then
+                    return true
+                end
+                break
+            end
+        end
+    end,
+
     calculate = function(self, card, context)
         if context.individual and context.cardarea == G.play  then
             if (not ((function()

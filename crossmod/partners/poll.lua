@@ -1,7 +1,7 @@
 Partner_API.Partner {
     key = "poll",
-    unlocked = true,
-    discovered = true,
+    unlocked = false,
+    discovered = false,
     pos = { x = 3, y = 0 },
     atlas = "partners",
     config = { extra = { rep1 = 1, rep2 = 2, numerator = 1, denominator = 3 } },
@@ -23,6 +23,17 @@ Partner_API.Partner {
                 denominator
             }
         }
+    end,
+
+    check_for_unlock = function(self, args)
+        for _, v in pairs(G.P_CENTER_POOLS["Joker"]) do
+            if v.key == "j_swp_3survey" then
+                if get_joker_win_sticker(v, true) >= 8 then
+                    return true
+                end
+                break
+            end
+        end
     end,
 
     calculate = function(self, card, context)

@@ -29,7 +29,7 @@ SMODS.Joker{ --Quartz
     eternal_compat = true,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     enhancement_gate = 'm_glass',
     pools = { ["swp_swp_jokers"] = true },

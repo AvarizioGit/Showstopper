@@ -13,7 +13,7 @@ SMODS.Voucher {
         }
     },
     unlocked = true,
-    discovered = true,
+    discovered = false,
     no_collection = false,
     can_repeat_soul = false,
     requires = {'v_swp_bigger_boosters'},

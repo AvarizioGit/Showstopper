@@ -32,7 +32,7 @@ SMODS.Joker{ --Road Repairs
     eternal_compat = false,
     perishable_compat = true,
     unlocked = true,
-    discovered = true,
+    discovered = false,
     atlas = 'Jokers',
     pools = { ["nx_nx_jokers"] = true },
     
