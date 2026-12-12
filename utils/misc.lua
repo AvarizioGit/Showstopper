@@ -120,7 +120,6 @@ end
 function swp_uti.chance_vars(obj, identifier, base_numerator, base_denominator)
   -- todo: many calls to swp_uti.chance_vars don't use the same identifier
   -- as the corresponding swp_uti.chance
-  -- (this doesn't matter much, we don't use identifiers)
   return SMODS.get_probability_vars(
     obj,
     base_numerator or 1,
