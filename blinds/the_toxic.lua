@@ -9,7 +9,7 @@ SMODS.Blind({
     },
     dollars = 5,
     mult = 2,
-    boss = { min = 1 },
+    boss = { min = 3 },
     boss_colour = HEX("ecd700"),
     atlas = "Blinds",
     pos = { x = 0, y = 11 },
@@ -24,8 +24,9 @@ SMODS.Blind({
 
     calculate = function(self, blind, context)
         if not blind.disabled and context.other_joker then
+            local penalty = math.min(mult, 3)
             return {
-                mult = -3
+                mult = -penalty
             }
         end
     end

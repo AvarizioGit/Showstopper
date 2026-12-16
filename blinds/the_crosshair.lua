@@ -19,7 +19,7 @@ SMODS.Blind({
     },
     dollars = 5,
     mult = 2,
-    boss = { min = 1 },
+    boss = { min = 2 },
     boss_colour = HEX("ea9600"),
     atlas = "Blinds",
     pos = { x = 0, y = 7 },
