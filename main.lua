@@ -127,7 +127,7 @@ if true then
     assert(SMODS.load_file("jokers/2hardhat.lua"))()
     assert(SMODS.load_file("jokers/2bungalow.lua"))()
     assert(SMODS.load_file("jokers/3mountainking.lua"))()
-    assert(SMODS.load_file("jokers/2heritage.lua"))()
+    --assert(SMODS.load_file("jokers/2heritage.lua"))()
     assert(SMODS.load_file("jokers/3omnicard.lua"))()
     assert(SMODS.load_file("jokers/2luckiercards.lua"))()
     assert(SMODS.load_file("jokers/3mirror.lua"))()
@@ -226,7 +226,7 @@ SMODS.ObjectType({
         ["j_swp_2hardhat"] = true,
         ["j_swp_2bungalow"] = true,
         ["j_swp_3mountainking"] = true,
-        ["j_swp_2heritage"] = true,
+        --["j_swp_2heritage"] = true,
         ["j_swp_3omnicard"] = true,
         ["j_swp_2luckiercards"] = true,
         ["j_swp_3mirror"] = true,
@@ -255,8 +255,8 @@ end
 if true then
     assert(SMODS.load_file("blinds/the_breeze.lua"))()
     assert(SMODS.load_file("blinds/the_crosshair.lua"))()
-    assert(SMODS.load_file("blinds/the_thief.lua"))()
-    assert(SMODS.load_file("blinds/the_scale.lua"))()
+    --assert(SMODS.load_file("blinds/the_thief.lua"))()
+    --assert(SMODS.load_file("blinds/the_scale.lua"))()
     assert(SMODS.load_file("blinds/the_enigma.lua"))()
     assert(SMODS.load_file("blinds/the_toxic.lua"))()
     assert(SMODS.load_file("blinds/the_note.lua"))()
