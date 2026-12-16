@@ -10,7 +10,7 @@ Showstopper is a somewhat vanilla+ mod made for pouring my ideas and art for a m
 * 53 Jokers
 * 3 Decks
 * 8 Vouchers
-* 12 (+1 Secret) Boss Blinds
+* 10 (+1 Secret) Boss Blinds
   
 # Crossmods:
 * 3 Sleeves
