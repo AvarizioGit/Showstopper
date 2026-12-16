@@ -134,8 +134,8 @@ if true then
     assert(SMODS.load_file("jokers/3withincount.lua"))()
     assert(SMODS.load_file("jokers/2forklift.lua"))()
     assert(SMODS.load_file("jokers/3cardpack.lua"))()
+    assert(SMODS.load_file("jokers/2energizer.lua"))()
 end
--- load the consumables
 --[[
 if true then
     assert(SMODS.load_file("consumables/adamas.lua"))()
@@ -232,7 +232,8 @@ SMODS.ObjectType({
         ["j_swp_3mirror"] = true,
         ["j_swp_3withincount"] = true,
         ["j_swp_2forklift"] = true,
-        ["j_swp_3cardpack"] = true
+        ["j_swp_3cardpack"] = true,
+        ["j_swp_2energizer"] = true
     },
 })
 
