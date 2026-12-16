@@ -2,11 +2,14 @@
 
 Showstopper is a somewhat vanilla+ mod made for pouring my ideas and art for a more chaotic Balatro experience, this mod is designed with little balance in mind so the numbers can go brrrr.
 
-<img width="1009" height="994" alt="image" src="https://github.com/user-attachments/assets/2c7528d8-8e96-4245-8334-f9ae14949124" />
+<img width="1366" height="766" alt="image" src="https://github.com/user-attachments/assets/9fc6ea02-48f3-4be6-b351-c1d6f628d12e" />
 
-<img width="1017" height="985" alt="image" src="https://github.com/user-attachments/assets/10e47936-be11-47cb-925d-8d9ef706dba5" />
+<img width="1366" height="765" alt="image" src="https://github.com/user-attachments/assets/34614260-70d8-4e0b-8c0a-efc986e92c07" />
 
-# Current addition as of 1.0.0
+<img width="1366" height="766" alt="image" src="https://github.com/user-attachments/assets/972b4018-21f3-4fb1-b028-8e92672afca7" />
+
+
+# Current addition as of 1.2.0
 * 53 Jokers
 * 3 Decks
 * 8 Vouchers
