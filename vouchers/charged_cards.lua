@@ -10,7 +10,7 @@ SMODS.Voucher {
     loc_txt = {
         name = 'Charged Cards',
         text = {
-            [1] = 'Played cards on {C:attention}first{}',
+            [1] = 'Played cards on {C:attention}last{}',
             [2] = 'played hand gives {X:red,C:white}X1.25{}',
             [3] = 'Mult when {C:attention}scored{}'
         },
@@ -20,14 +20,14 @@ SMODS.Voucher {
     },
     cost = 10,
     unlocked = true,
-    discovered = false,
+    discovered = true,
     no_collection = false,
     can_repeat_soul = false,
     requires = {'v_swp_powered_cards'},
     atlas = 'Vouchers',
     calculate = function(self,card,context)
         if context.individual and context.cardarea == G.play then
-            if G.GAME.current_round.hands_played == 0 then
+            if G.GAME.current_round.hands_left == 0 then
                 return {
                     Xmult = 1.25,
                     card = context.other_card
