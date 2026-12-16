@@ -6,7 +6,7 @@ local energizer = SMODS.Joker{ --Energizer
         ['name'] = 'Energizer',
         ['text'] = {
             [1] = 'All {X:red,C:white}XMult{} sources gives {X:red,C:white}X#1#{} more',
-            [2] = '{C:green}#2# in #3#{} chance to {C:attention}increase{} this value by {X:red,C:white}#4#{}',
+            [2] = '{C:green}#2# in #3#{} chance to {C:attention}increase{} this value by {X:red,C:white}X#4#{}',
             [3] = 'when a {C:attention}Three of a Kind{} of {C:attention}Aces{} is played'
         },
         ['unlock'] = {
