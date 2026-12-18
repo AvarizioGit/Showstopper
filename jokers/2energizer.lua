@@ -1,7 +1,7 @@
 
 local energizer = SMODS.Joker{ --Energizer
     key = "2energizer",
-    config = { extra = { bonus = 0.1, scale = 0.05, odds = 3 } },  
+    config = { extra = { bonus = 0.05, scale = 0.05, odds = 3 } },  
     loc_txt = {
         ['name'] = 'Energizer',
         ['text'] = {
