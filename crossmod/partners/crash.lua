@@ -33,7 +33,7 @@ Partner_API.Partner {
 
     calculate = function(self, card, context)
         if context.individual and context.cardarea == G.hand and context.end_of_round  then
-            if ((context.other_card:is_suit("Clubs") or SMODS.get_enhancements(context.other_card)["m_bonus"] == true or context.other_card.edition and context.other_card.edition.key == "foil" or context.other_card.seal == "Blue")) and (not ((function()
+            if ((context.other_card:is_suit("Clubs") or SMODS.get_enhancements(context.other_card)["m_bonus"] == true or context.other_card.edition and context.other_card.edition.key == "e_foil" or context.other_card.seal == "Blue")) and (not ((function()
                 for i, v in pairs(G.jokers.cards) do
                     if v.config.center.key == "j_swp_3bluescreen" then 
                         return true
@@ -45,7 +45,7 @@ Partner_API.Partner {
                 return {
                     extra = { message = localize('k_upgrade_ex'), colour = G.C.CHIPS }, card = card
                 }
-            elseif ((context.other_card:is_suit("Clubs") or SMODS.get_enhancements(context.other_card)["m_bonus"] == true or context.other_card.edition and context.other_card.edition.key == "foil" or context.other_card.seal == "Blue")) and ((function()
+            elseif ((context.other_card:is_suit("Clubs") or SMODS.get_enhancements(context.other_card)["m_bonus"] == true or context.other_card.edition and context.other_card.edition.key == "e_foil" or context.other_card.seal == "Blue")) and ((function()
                 for i, v in pairs(G.jokers.cards) do
                     if v.config.center.key == "j_swp_3bluescreen" then 
                         return true
